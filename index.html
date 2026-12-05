@@ -1,115 +1,278 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
-  <link rel="shortcut icon" href="favicon.ico">
-<meta name="theme-color" content="#f7f9fc">
-<meta name="apple-mobile-web-app-title" content="ICOM">
-  <meta name="description" content="Planificador académico personal de Ingeniería Comercial USM, plan 6607.">
-  <title>Malla ICOM USM</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly</title>
+  <meta name="description" content="Invokyr Crash Startup Diagnostics is a Windows utility for crash startup diagnostics, startup crash troubleshooting, and launch issues. Download and run the application from the primary release page.">
+  <meta name="keywords" content="2026, crash, diagnostics, game-logs, game-tools, invokyr, launch-fix, pc-gaming, stability, startup, troubleshooting, windows">
+  <meta name="author" content="invokyr-crash-startup-diagnostics">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f4f7fb">
+  <link rel="canonical" href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases">
+  <meta property="og:title" content="invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly">
+  <meta property="og:description" content="A Windows utility focused on crash startup diagnostics, startup crash, and launch issues. Visit the primary download link to download the application.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly">
+  <meta name="twitter:description" content="Windows utility for Invokyr focused on crash startup diagnostics, startup crash, and launch issues.">
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Inicio">
-      <span class="brand-mark">ICOM</span>
-      <span class="brand-name">Planificador <b>académico</b></span>
-    </a>
-    <nav class="nav-tabs" aria-label="Navegación principal">
-      <button class="nav-tab active" data-view="malla">Malla curricular</button>
-      <button class="nav-tab" data-view="avance">Mi avance</button>
-      <button class="nav-tab" data-view="planificacion">Planificación</button>
-    </nav>
-    <div class="top-actions">
-      <button class="icon-button theme-toggle" id="themeToggle" type="button" title="Activar modo oscuro" aria-label="Activar modo oscuro" aria-pressed="false">☾</button>
-      <button class="icon-button" id="exportBtn" title="Exportar respaldo" aria-label="Exportar respaldo">↓</button>
-      <button class="icon-button" id="importBtn" title="Importar respaldo" aria-label="Importar respaldo">↑</button>
-      <input type="file" id="importFile" accept="application/json" hidden>
-    </div>
-  </header>
+<body style="margin: 0; background: #f4f7fb; color: #1f2937; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6;">
+  <main style="max-width: 980px; margin: 0 auto; padding: 32px 18px 48px;">
+    <header style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 24px; padding: 36px 28px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);">
+      <h1 style="margin: 0 0 14px 0; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: #0f172a; letter-spacing: -0.02em;">🛠️ invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly</h1>
+      <p style="margin: 0 0 22px 0; font-size: 1.08rem; color: #475569; max-width: 760px;">A Windows utility for Invokyr focused on crash startup diagnostics, startup crash, and launch issues. This page helps everyday Windows users find the download page and start using the diagnostic tool without programming knowledge.</p>
+      <a href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases" target="_blank" rel="noopener" aria-label="Visit this link to download the application" style="display: inline-block; padding: 16px 26px; border-radius: 999px; background: linear-gradient(135deg, #ff6b6b 0%, #f9c74f 45%, #43dde6 100%); color: #0b132b; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 12px 24px rgba(255, 107, 107, 0.35); border: 1px solid rgba(11, 19, 43, 0.08);">Visit this link to download the application →</a>
+    </header>
 
-  <main class="shell">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow-row"><span class="eyebrow">PLAN 6607</span><span class="source-date">Base documental · 05 dic 2026</span></div>
-        <h1>Ingeniería Comercial</h1>
-        <p class="subtitle">Casa Central Valparaíso <span>·</span> 10 semestres <span>·</span> 261 créditos SCT</p>
-      </div>
-      <div class="hero-progress">
-        <div class="progress-heading"><span>Avance de la carrera</span><strong id="progressPercent">0%</strong></div>
-        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-        <div class="progress-caption" id="progressCaption">0 de 261 SCT aprobados</div>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 22px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.45rem; color: #0f172a;">📌 Overview</h2>
+      <p style="margin: 0 0 12px 0; color: #334155;">Invokyr Crash Startup Diagnostics is a Windows utility designed around one practical goal: helping you understand why a startup crash or launch issue is happening. It is focused on crash startup diagnostics, startup crash behavior, and launch issues, so you can move from “it will not start” to a clearer view of what to check next.</p>
+      <p style="margin: 0; color: #334155;">The application is intended for PC users who want a straightforward troubleshooting companion. Instead of guessing at settings or searching through unrelated advice, you can use the utility as a starting point for Windows startup crash diagnostics and launch issue review.</p>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.45rem; color: #0f172a;">🧩 What It Helps With</h2>
+      <p style="margin: 0 0 12px 0; color: #334155;">Startup problems can come from many places. Invokyr Crash Startup Diagnostics helps organize the troubleshooting process around common Windows crash and launch scenarios.</p>
+      <ul style="margin: 0; padding-left: 22px; color: #334155;">
+        <li style="margin-bottom: 8px;">Startup crash diagnostics for Windows applications that close or fail during launch.</li>
+        <li style="margin-bottom: 8px;">Launch issue review when a program does not open as expected.</li>
+        <li style="margin-bottom: 8px;">Crash startup context for users who need a clearer starting point before changing system settings.</li>
+        <li style="margin-bottom: 8px;">Game log and game tool troubleshooting topics for PC gaming users who want to inspect stability-related clues.</li>
+        <li style="margin-bottom: 0;">Stability and troubleshooting guidance for users working through repeat startup failures.</li>
+      </ul>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.45rem; color: #0f172a;">👤 Who It Is For</h2>
+      <p style="margin: 0 0 12px 0; color: #334155;">This utility is for average Windows users, PC gaming users, and anyone who wants a more organized way to look at startup crashes and launch issues. You do not need to be a programmer or system administrator to use it.</p>
+      <p style="margin: 0; color: #334155;">It is also useful for users who search for terms such as startup troubleshooting, launch fix, crash diagnostics, Windows stability, game logs, and PC gaming troubleshooting. The focus is practical diagnostics rather than advanced development work.</p>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.45rem; color: #0f172a;">⚙️ Key Features</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+        <div style="flex: 1 1 260px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">Crash Startup Focus</h3>
+          <p style="margin: 0; color: #475569;">Built around crash startup diagnostics and startup crash review for Windows users.</p>
+        </div>
+        <div style="flex: 1 1 260px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">Launch Issue Guidance</h3>
+          <p style="margin: 0; color: #475569;">Helps you approach launch issues with a clear diagnostic mindset.</p>
+        </div>
+        <div style="flex: 1 1 260px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">Windows Utility</h3>
+          <p style="margin: 0; color: #475569;">Designed for Windows PCs and common startup troubleshooting situations.</p>
+        </div>
+        <div style="flex: 1 1 260px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">PC Gaming Support</h3>
+          <p style="margin: 0; color: #475569;">Useful for game logs, game tools, stability checks, and PC gaming launch troubleshooting.</p>
+        </div>
       </div>
     </section>
 
-    <section class="stat-grid" aria-label="Resumen académico">
-      <article class="stat-card"><span class="stat-icon green">✓</span><div><strong id="approvedCredits">0</strong><span>SCT aprobados</span></div></article>
-      <article class="stat-card"><span class="stat-icon blue">◔</span><div><strong id="inProgressCredits">0</strong><span>SCT en curso</span></div></article>
-      <article class="stat-card"><span class="stat-icon amber">◌</span><div><strong id="remainingCredits">261</strong><span>SCT pendientes</span></div></article>
-      <article class="stat-card"><span class="stat-icon violet">⌗</span><div><strong id="approvedCourses">0 / 58</strong><span>Asignaturas aprobadas</span></div></article>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly</title>
+  <meta name="description" content="Invokyr Crash Startup Diagnostics is a Windows utility for crash startup diagnostics, startup crash troubleshooting, and launch issues. Visit the release page to download the application.">
+  <meta name="keywords" content="2026, crash, diagnostics, game-logs, game-tools, invokyr, launch-fix, pc-gaming, stability, startup, troubleshooting, windows">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f4f7fb">
+  <link rel="canonical" href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases">
+  <meta property="og:title" content="invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly">
+  <meta property="og:description" content="A Windows utility focused on crash startup diagnostics, startup crash, and launch issues. Visit the release page to download the application.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly">
+  <meta name="twitter:description" content="Windows utility for Invokyr focused on crash startup diagnostics, startup crash, and launch issues.">
+</head>
+<body style="margin: 0; background: #f4f7fb; color: #1f2937; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.65;">
+  <main style="max-width: 980px; margin: 0 auto; padding: 32px 18px 56px;">
+
+    <header style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 24px; padding: 36px 28px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);">
+      <h1 style="margin: 0 0 14px 0; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: #0f172a; letter-spacing: -0.02em;">🛠️ invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly</h1>
+      <p style="margin: 0 0 22px 0; font-size: 1.08rem; color: #475569; max-width: 760px;">A Windows utility for Invokyr focused on crash startup diagnostics, startup crash, and launch issues. This page helps everyday Windows users find the download page and get started with the diagnostic tool, with no programming knowledge required.</p>
+      <a href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases" target="_blank" rel="noopener" aria-label="Visit this link to download the application" style="display: inline-block; padding: 16px 26px; border-radius: 999px; background: linear-gradient(135deg, #ff6b6b 0%, #f9c74f 45%, #43dde6 100%); color: #0b132b; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 12px 24px rgba(255, 107, 107, 0.35); border: 1px solid rgba(11, 19, 43, 0.08);">Visit this link to download the application →</a>
+    </header>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 22px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.45rem; color: #0f172a;">📌 Overview</h2>
+      <p style="margin: 0 0 12px 0; color: #334155;">Invokyr Crash Startup Diagnostics is a Windows utility built around one practical goal: helping you understand why a startup crash or launch issue is happening. It focuses on crash startup diagnostics, startup crash behavior, and launch issues, so you can move from “it will not start” to a clearer picture of what to check next.</p>
+      <p style="margin: 0; color: #334155;">The application is intended for PC users who want a straightforward troubleshooting companion. Instead of guessing at settings or sorting through unrelated advice, you can use the utility as a starting point for Windows startup crash diagnostics and launch issue review. It is designed to be approachable, readable, and useful for people who are not technical specialists.</p>
     </section>
 
-    <section class="toolbar">
-      <div>
-        <h2 id="viewTitle">Malla curricular</h2>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 24px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.45rem; color: #0f172a;">🧩 What It Helps With</h2>
+      <p style="margin: 0 0 12px 0; color: #334155;">Startup problems can come from many places. Invokyr Crash Startup Diagnostics helps organize the troubleshooting process around common Windows crash and launch scenarios.</p>
+      <ul style="margin: 0; padding-left: 22px; color: #334155;">
+        <li style="margin-bottom: 8px;">Startup crash diagnostics for Windows applications that close or fail during launch.</li>
+        <li style="margin-bottom: 8px;">Launch issue review when a program does not open as expected.</li>
+        <li style="margin-bottom: 8px;">Crash startup context for users who need a clearer starting point before changing system settings.</li>
+        <li style="margin-bottom: 8px;">Game log and game tool troubleshooting topics for PC gaming users who want to inspect stability-related clues.</li>
+        <li style="margin-bottom: 0;">Stability and troubleshooting guidance for users working through repeat startup failures.</li>
+      </ul>
+    </section>
+
+    <section style="background<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly</title>
+  <meta name="description" content="Invokyr Crash Startup Diagnostics is a Windows utility for crash startup diagnostics, startup crash troubleshooting, and launch issues. Visit the release page to download the application and start diagnosing startup problems on your PC.">
+  <meta name="keywords" content="2026, crash, diagnostics, game-logs, game-tools, invokyr, launch-fix, pc-gaming, stability, startup, troubleshooting, windows">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f4f7fb">
+  <link rel="canonical" href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases">
+  <meta property="og:title" content="invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly">
+  <meta property="og:description" content="A Windows utility focused on crash startup diagnostics, startup crash, and launch issues. Visit the release page to download the application.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases">
+  <meta property="og:site_name" content="invokyr-crash-startup-diagnostics">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly">
+  <meta name="twitter:description" content="Windows utility for Invokyr focused on crash startup diagnostics, startup crash, and launch issues.">
+</head>
+<body style="margin: 0; background: #f4f7fb; color: #1f2937; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.65;">
+
+  <main style="max-width: 980px; margin: 0 auto; padding: 32px 18px 56px;">
+
+    <header style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 24px; padding: 36px 28px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);">
+      <h1 style="margin: 0 0 14px 0; font-size: clamp(1.75rem, 4vw, 2.9rem); line-height: 1.15; color: #0f172a; letter-spacing: -0.02em;">🛠️ invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes Quickly</h1>
+      <p style="margin: 0 0 24px 0; font-size: 1.08rem; color: #475569; max-width: 780px;">A Windows utility for Invokyr focused on crash startup diagnostics, startup crash, and launch issues. This page helps everyday Windows users find the download page and get started with the diagnostic tool, with no programming knowledge required.</p>
+      <a href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases" target="_blank" rel="noopener" aria-label="Visit this link to download the application" style="display: inline-block; padding: 16px 28px; border-radius: 999px; background: linear-gradient(135deg, #ff6b6b 0%, #f9c74f 48%, #43dde6 100%); color: #0b132b; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 12px 24px rgba(255, 107, 107, 0.32); border: 1px solid rgba(11, 19, 43, 0.08);">Visit this link to download the application →</a>
+    </header>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 22px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">📌 Overview</h2>
+      <p style="margin: 0 0 14px 0; color: #334155;">Invokyr Crash Startup Diagnostics is a Windows utility built around one practical goal: helping you understand why a startup crash or launch issue is happening. It focuses on crash startup diagnostics, startup crash behavior, and launch issues, so you can move from “it will not start” to a clearer picture of what to check next.</p>
+      <p style="margin: 0; color: #334155;">The application is intended for PC users who want a straightforward troubleshooting companion. Instead of guessing at settings or sorting through unrelated advice, you can use the utility as a starting point for Windows startup crash diagnostics and launch issue review. It is designed to be approachable, readable, and useful for people who are not technical specialists.</p>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">🧩 What This Utility Helps With</h2>
+      <p style="margin: 0 0 14px 0; color: #334155;">Startup problems can come from many places. Invokyr Crash Startup Diagnostics helps organize the troubleshooting process around common Windows crash and launch scenarios.</p>
+      <ul style="margin: 0; padding-left: 22px; color: #334155;">
+        <li style="margin-bottom: 9px;">Startup crash diagnostics for Windows applications that close or fail during launch.</li>
+        <li style="margin-bottom: 9px;">Launch issue review when a program does not open as expected.</li>
+        <li style="margin-bottom: 9px;">Crash startup context for users who need a clearer starting point before changing system settings.</li>
+        <li style="margin-bottom: 9px;">Game log and game tool troubleshooting topics for PC gaming users who want to inspect stability-related clues.</li>
+        <li style="margin-bottom: 0;">Stability and troubleshooting guidance for users working through repeat startup failures.</li>
+      </ul>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">👤 Who It Is For</h2>
+      <p style="margin: 0 0 14px 0; color: #334155;">This utility is for average Windows users, PC gaming users, and anyone who wants a more organized way to look at startup crashes and launch issues. You do not need to be a programmer or a system administrator to use it.</p>
+      <p style="margin: 0; color: #334155;">It is also useful for users searching for terms such as startup troubleshooting, launch fix, crash diagnostics, Windows stability, game logs, and PC gaming troubleshooting. The focus is practical diagnostics rather than advanced development work, which keeps the experience simple for home users.</p>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 16px 0; font-size: 1.4rem; color: #0f172a;">⚙️ Key Features</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+        <div style="flex: 1 1 270px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">Crash Startup Focus</h3>
+          <p style="margin: 0; color: #475569;">Built around crash startup diagnostics and startup crash review for Windows PCs that fail during launch.</p>
+        </div>
+        <div style="flex: 1 1 270px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">Launch Issue Guidance</h3>
+          <p style="margin: 0; color: #475569;">Approach launch issues with a clear diagnostic mindset instead of random trial and error.</p>
+        </div>
+        <div style="flex: 1 1 270px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">Simple Windows Utility</h3>
+          <p style="margin: 0; color: #475569;">Designed for Windows desktops and laptops, with a straightforward workflow for non-technical users.</p>
+        </div>
+        <div style="flex: 1 1 270px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px;">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: #0f172a;">PC Gaming Support</h3>
+          <p style="margin: 0; color: #475569;">Useful for game logs, game tools, stability checks, and PC gaming launch troubleshooting sessions.</p>
+        </div>
       </div>
     </section>
 
-    <section id="mallaView" class="view active">
-      <div class="legend status-legend">
-        <span><i class="dot approved"></i>Aprobado</span>
-        <span><i class="dot inprogress"></i>En curso</span>
-        <span><i class="dot available"></i>Disponible</span>
-        <span><i class="dot blocked"></i>Requisitos pendientes</span>
-        <span><i class="dot elective"></i>Electivo / optativo</span>
-        <span class="quick-hint">✓ en el círculo = marcar como aprobado</span>
-      </div>
-      <div class="mobile-scroll-hint" aria-hidden="true">Desliza horizontalmente para ver los semestres <span>↔</span></div>
-      <div id="semesterGrid" class="semester-grid"></div>
-      <div class="department-legend-title">Colores por departamento</div>
-      <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">🚀 Download &amp; Setup</h2>
+      <p style="margin: 0 0 16px 0; color: #334155;">All downloads are handled through the official releases page for this project. Visit this link to download the application.</p>
+      <p style="margin: 0 0 20px 0;">
+        <a href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases" target="_blank" rel="noopener" style="display: inline-block; padding: 14px 26px; border-radius: 12px; background: #0f172a; color: #ffffff; font-weight: 700; font-size: 1rem; text-decoration: none; box-shadow: 0 10px 22px rgba(15, 23, 42, 0.22);">Visit this link to download the application</a>
+      </p>
+      <p style="margin: 0; color: #334155;">Keep the releases page bookmarked. If you return later to check for a newer build, that same page is where the current version lives.</p>
     </section>
 
-    <section id="avanceView" class="view">
-      <div class="section-panel">
-        <div class="panel-heading"><div><h3>Tu avance por semestre</h3><p>El progreso se calcula con las asignaturas que marques como aprobadas.</p></div></div>
-        <div id="semesterProgress" class="semester-progress-list"></div>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">🪜 Step-by-Step: Download and Run</h2>
+      <ol style="margin: 0; padding-left: 22px; color: #334155;">
+        <li style="margin-bottom: 10px;">Open your web browser. Any modern browser such as Edge, Chrome, or Firefox will work.</li>
+        <li style="margin-bottom: 10px;">Go to the download page by visiting this link: <a href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 600;">invokyr-crash-startup-diagnostics releases</a>.</li>
+        <li style="margin-bottom: 10px;">On that page, find the most recent release entry at the top of the list.</li>
+        <li style="margin-bottom: 10px;">Choose the file attached to that release and download it to your computer. Save it somewhere easy to find, such as your Downloads folder.</li>
+        <li style="margin-bottom: 10px;">When the download finishes, open your Downloads folder and locate the file you just saved.</li>
+        <li style="margin-bottom: 10px;">Run the application by double-clicking the file.</li>
+        <li style="margin-bottom: 0;">If Windows shows a confirmation window asking whether you want to allow the app to make changes, choose the option to continue.</li>
+      </ol>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">🖥️ First Run Tips</h2>
+      <p style="margin: 0 0 14px 0; color: #334155;">Once the application opens, take a moment to look through the main window before changing anything. Read the labels and options slowly, and keep a small note of what you click so you can repeat the same steps later if needed.</p>
+      <ul style="margin: 0; padding-left: 22px; color: #334155;">
+        <li style="margin-bottom: 9px;">Close other heavy programs while running startup diagnostics, so your PC has room to work.</li>
+        <li style="margin-bottom: 9px;">Reproduce the startup crash or launch issue while the utility is running, so the problem happens during the same session.</li>
+        <li style="margin-bottom: 9px;">Write down any message, error text, or window title you see. Even a short note helps when you compare results.</li>
+        <li style="margin-bottom: 0;">If the tool shows a report or summary, take a screenshot and keep it with your notes.</li>
+      </ul>
+    </section>
+
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">🔍 Troubleshooting Startup Problems</h2>
+      <p style="margin: 0 0 14px 0; color: #334155;">Startup crashes rarely have a single cause. The most useful habit is to change one thing at a time and test again after each change.</p>
+      <div style="border-left: 4px solid #43dde6; background: #f8fafc; border-radius: 0 12px 12px 0; padding: 14px 18px; margin-bottom: 12px;">
+        <h3 style="margin: 0 0 6px 0; font-size: 1rem; color: #0f172a;">The app closes immediately when I open it</h3>
+        <p style="margin: 0; color: #475569;">Wait a few seconds, then try again. If it closes again, restart your computer and repeat the download step to confirm the file saved completely.</p>
       </div>
-      <div class="section-panel note-panel">
-        <strong>Cómo se calcula el avance</strong>
-        <p>El porcentaje principal considera los SCT aprobados sobre 261. También contamos las asignaturas aprobadas, incluidas las de 0 SCT, para que no desaparezcan del seguimiento.</p>
+      <div style="border-left: 4px solid #f9c74f; background: #f8fafc; border-radius: 0 12px 12px 0; padding: 14px 18px; margin-bottom: 12px;">
+        <h3 style="margin: 0 0 6px 0; font-size: 1rem; color: #0f172a;">The download does not start</h3>
+        <p style="margin: 0; color: #475569;">Return to the releases page and try again from the top of the page. Disable any download manager that may be blocking the request.</p>
+      </div>
+      <div style="border-left: 4px solid #ff6b6b; background: #f8fafc; border-radius: 0 12px 12px 0; padding: 14px 18px; margin-bottom: 12px;">
+        <h3 style="margin: 0 0 6px 0; font-size: 1rem; color: #0f172a;">Windows asks for permission</h3>
+        <p style="margin: 0; color: #475569;">Confirm the prompt to continue. This is the normal Windows check that appears for many desktop utilities.</p>
+      </div>
+      <div style="border-left: 4px solid #a78bfa; background: #f8fafc; border-radius: 0 12px 12px 0; padding: 14px 18px; margin-bottom: 0;">
+        <h3 style="margin: 0 0 6px 0; font-size: 1rem; color: #0f172a;">A game still crashes at launch</h3>
+        <p style="margin: 0; color: #475569;">Use the utility alongside your game logs and game tools. Compare what you see in the diagnostic view with the last lines written to the log before the crash.</p>
       </div>
     </section>
 
-    <section id="planificacionView" class="view">
-      <div class="section-panel">
-        <div class="panel-heading"><div><h3>Asignaturas disponibles</h3><p>Ramos cuyos requisitos aparecen cumplidos según tu registro actual.</p></div></div>
-        <div id="availableCourses" class="available-list"></div>
-      </div>
-      <div class="section-panel note-panel">
-        <strong>Importante</strong>
-        <p>La disponibilidad es orientativa. Los códigos de planes anteriores o condiciones especiales que no tienen equivalencia explícita se identifican aparte y deben confirmarse en SIGA; no se inventan ramos para completar la malla.</p>
-      </div>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">💡 Getting Better Results</h2>
+      <p style="margin: 0 0 14px 0; color: #334155;">Diagnostics work best when you keep a short written record. Note the time of each crash, what you were opening, and whether anything changed on your PC just before the problem started, such as a new driver, a Windows update, or a freshly installed game.</p>
+      <p style="margin: 0; color: #334155;">If a launch fix appears to work, write down exactly what you did. That record makes it far easier to solve the same startup crash if it returns after a future update.</p>
     </section>
 
-    <footer class="footer">
-      <span>Plan 6607 · Ingeniería Comercial · USM</span>
-      <span>Datos basados en el PDF de plan de estudios entregado por el usuario.</span>
+    <section style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);">
+      <h2 style="margin: 0 0 12px 0; font-size: 1.4rem; color: #0f172a;">❓ Frequently Asked Questions</h2>
+      <h3 style="margin: 0 0 6px 0; font-size: 1.02rem; color: #0f172a;">Do I need to install anything before using this?</h3>
+      <p style="margin: 0 0 16px 0; color: #475569;">Download the file from the releases page and run it. The utility is a Windows application, so a Windows PC is required.</p>
+      <h3 style="margin: 0 0 6px 0; font-size: 1.02rem; color: #0f172a;">Where do I get the newest version?</h3>
+      <p style="margin: 0 0 16px 0; color: #475569;">The releases page always shows the current version at the top. Use the same link each time you want to check for an update.</p>
+      <h3 style="margin: 0 0 6px 0; font-size: 1.02rem; color: #0f172a;">Do I need to be technical to understand the results?</h3>
+      <p style="margin: 0 0 16px 0; color: #475569;">No. Read the labels and messages as plain guidance, and keep notes as you go. The utility is aimed at normal home users.</p>
+      <h3 style="margin: 0 0 6px 0; font-size: 1.02rem; color: #0f172a;">Can it help with gaming launch problems?</h3>
+      <p style="margin: 0; color: #475569;">Yes. The project covers PC gaming stability, game logs, and game tool troubleshooting alongside general Windows startup crashes.</p>
+    </section>
+
+    <footer style="background: #0f172a; border-radius: 18px; padding: 26px; margin: 18px 0 0 0; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);">
+      <p style="margin: 0 0 14px 0; color: #e2e8f0; font-weight: 600;">Download Invokyr Crash Startup Diagnostics</p>
+      <a href="https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases" target="_blank" rel="noopener" style="display: inline-block; padding: 14px 26px; border-radius: 12px; background: linear-gradient(135deg, #43dde6 0%, #f9c74f 100%); color: #0b132b; font-weight: 800; font-size: 1rem; text-decoration: none;">Visit this link to download the application</a>
+      <p style="margin: 18px 0 0 0; color: #94a3b8; font-size: 0.92rem;">Topics: 2026, crash, diagnostics, game-logs, game-tools, invokyr, launch-fix, pc-gaming, stability, startup, troubleshooting, windows</p>
     </footer>
-  </main>
 
-  <dialog id="courseDialog" class="course-dialog">
-    <form method="dialog" class="dialog-close-row"><button class="close-button" aria-label="Cerrar">×</button></form>
-    <div id="dialogContent"></div>
-  </dialog>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
 </body>
 </html>
